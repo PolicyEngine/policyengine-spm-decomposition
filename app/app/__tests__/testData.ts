@@ -66,6 +66,8 @@ export const TEST_DATA: DecompositionData = {
       },
     ],
   },
+  program_effects: [],
+  demographics: { by_age: [], by_race: [] },
   weight_rebalancing: {
     groups: [
       {
